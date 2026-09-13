@@ -41,6 +41,6 @@ nook은 사전적인 뜻으로 구석진 공간을 뜻합니다. <br/>
 
 - **[idp](https://github.com/nookbox/idp)** — OIDC / OAuth 2.0 인증 서버. 여기 서비스들은 전부 이걸로 로그인합니다.
 - **[nookbox](https://github.com/nookbox/nookbox)** — nookbox 랜딩페이지 Next.js + NestJS 모노레포.
-- **[rescene-game](https://github.com/nookbox/rescene-game)** — three.js를 처음부터 배우면서 만드는 게임.
+- **[crossy-road](https://github.com/nookbox/crossy-road)** — three.js를 처음부터 배우면서 만드는 길건너기 게임.
 
 만들면서 내린 결정과 그때의 생각은 각 레포의 위키에 남깁니다.
